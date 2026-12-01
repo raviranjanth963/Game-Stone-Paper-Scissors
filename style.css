@@ -80,8 +80,7 @@ p {
 }
 
 .msg-container {
-    /* margin-top: 3rem; */
-    margin-top: 39rem;
+    margin-top: 3rem;
     display: flex;
     align-items: center;
     justify-content: center;
